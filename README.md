@@ -35,11 +35,11 @@ Since this is a client-side web application, no complex installation or server s
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/QR_CodeCraze.git
+   git clone https://github.com/Tirthkapatel/Qr_Gen_Pro.git
    ```
 2. **Navigate to the directory:**
    ```bash
-   cd QR_CodeCraze
+   cd Qr_Gen_Pro
    ```
 3. **Run the app:**
    Simply double-click on `index.html` to open it in your favorite web browser.
@@ -60,7 +60,7 @@ Here is a glimpse of the application's interface:
 
 ## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/your-username/QR_CodeCraze/issues).
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/Tirthkapatel/Qr_Gen_Pro/issues).
 
 ## 📄 License
 
